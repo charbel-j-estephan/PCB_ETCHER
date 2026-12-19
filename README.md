@@ -4,6 +4,8 @@
 
 **Drop a Gerber file in your browser. Watch a pen draw your circuit onto copper.**
 
+<p><a href="https://charbel-j-estephan.com/projects/cnc-pcb-plotter">Full case study on charbel-j-estephan.com</a> · Built by <a href="https://charbel-j-estephan.com">Charbel J. Estephan</a></p>
+
 A 2 axis plotter that draws PCB traces as etch resist. A PIC16F877A written in pure assembly drives the motors. An ESP32 hosts the web page and talks to a small cloud service that turns Gerber into motion.
 
 ![PIC16F877A](https://img.shields.io/badge/MCU-PIC16F877A-red)
